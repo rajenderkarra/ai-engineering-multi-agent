@@ -1,8 +1,7 @@
 # AI Engineering Multi-Agent
 
 A practical reference project for building multi-agent applications with the
-[Strands Agents SDK](https://strandsagents.com/). It refactors four notebook
-lessons into shared Python infrastructure and runnable examples. Groq is the
+[Strands Agents SDK](https://strandsagents.com/). Groq is the
 default OpenAI-compatible provider; OpenAI is also supported.
 
 > **Scope:** examples are learning demonstrations, not investment, tutoring,
